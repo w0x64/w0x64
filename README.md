@@ -26,6 +26,7 @@
 | **[windows-environment-assessment](https://github.com/w0x64/windows-environment-assessment)** ⭐ | PowerShell toolkit to document an unfamiliar Windows environment end to end, plus optional authorized subnet discovery. **Open source** | PowerShell |
 | **IT Ops Dashboard** | Turns new-hire and offboarding tickets into finished provisioning docs, with a live view of the ticket queue. 80+ releases. | Python · FastAPI · Zendesk API |
 | **Offboarding Console** | Records everything a leaver had across seven admin systems, batch look-ups for every recent leaver, guided removal with per-system confirmation, HR's 17-step checklist and a full audit trail | Browser automation · M365 · Okta |
+| **Onboarding Console** | New-hire tickets → step-by-step account setup: checks the username and rehire status first, fills the workflow form, posts and reads back the ticket note; each step locked until the last is confirmed | Browser automation · AD · Okta |
 | **Badge Console** | Badge photos → verified access-control records, with a dry run first and read-back verification; pairs a whole stack of badge photos at once | AI vision · Browser automation |
 | **Door & Access Console** | Interactive map of 137 access-control devices from the integrator's drawings, with field-walk checks, vendor service and cost tracking, and AI answers from its own records | Access control · AI vision |
 | **Team Ticket Board** | Shared live queue view with team claims, flags and notes, plus AI triage | Zendesk API · Claude |
@@ -33,9 +34,12 @@
 | **Laptop Build Timing Analysis** | Device log → build timeline; found a reboot collision and cut a build from 1h 51m to ~1h 20m | RMM logs · Root cause |
 | **Chrome Side Panel for Tickets** | Playbooks, past fixes and reply templates beside every ticket; zero added API calls | JavaScript · Chrome extension |
 | **In the Field** | Proved a door-station fault wasn't the network, found a stuck job blocking months of backups, cut alert noise from ~14,000 to under 1,000 | Troubleshooting · Cabling |
+| **Auditing My Own Tools** | Read-only review of all 24 tools I'd built: ~100 issues found, 13 high severity, all but nine fixed the same day with an undo note for each | QA · Security review |
 | **Print Queue Repair** | Two-step stuck-print-job fix: a read-only check, then clear one job only (dry run by default, refuses if the job changed) | PowerShell · Remote management |
 | **Showroom Signage Panel** | One page to check the showroom TVs and drag a video onto any of them | JavaScript |
 | **Local Media Converter** | Personal tool I use at work: H.264, trim, GIFs, frame grabs, audio and batch HEIC conversion, all in the browser so files never leave the computer | JavaScript · WebCodecs |
+| **Home Watch** *(in progress)* | Home network sensor: new-device and ARP-spoofing alerts, honeypot tripwires, weekly port audit of my own devices, hardening checklist | Linux · Docker · nmap |
+| **Control Board** | One page to health-check and restart my local dashboards; fixed commands only, localhost only | Python · launchd |
 | **AI Agent Skills for IT** | Packaged agent workflows: onboarding/offboarding end to end, and screen recording → written SOP | Claude · Python |
 | **Ticket Round-Robin** | Took over a teammate's auto-assigner and hardened it: staged rollout, 5-per-cycle cap, write log, 18 tests | Node.js · Zendesk API |
 | **Reporting Deck Automation** | BI dashboard → validated 45-slide PowerPoint report; a week and a half of work down to ~20 minutes | Python · PowerPoint |
