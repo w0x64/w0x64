@@ -25,8 +25,9 @@
 |---|---|---|
 | **[windows-environment-assessment](https://github.com/w0x64/windows-environment-assessment)** ⭐ | PowerShell toolkit to document an unfamiliar Windows environment end to end, plus optional authorized subnet discovery. **Open source** | PowerShell |
 | **IT Ops Dashboard** | Turns new-hire and offboarding tickets into finished provisioning docs, with a live view of the ticket queue. 80+ releases. | Python · FastAPI · Zendesk API |
-| **Offboarding Console** | Records everything a leaver had across seven admin systems, batch look-ups for every recent leaver, guided removal with per-system confirmation, HR's 17-step checklist and a full audit trail | Browser automation · M365 · Okta |
+| **Offboarding Console** | Records everything a leaver had across seven admin systems, batch look-ups, guided removal with per-system confirmation, HR's 17-step checklist and a full audit trail. Now a Mac app with a native sign-in helper and a manager overview | Browser automation · Swift · M365 · Okta |
 | **Onboarding Console** | New-hire tickets → step-by-step account setup: checks the username and rehire status first, fills the workflow form, posts and reads back the ticket note; each step locked until the last is confirmed | Browser automation · AD · Okta |
+| **Equipment Return Tracker** | Client laptop returns and new-hire shipments: one-press sync, photo check-in that reads the serial, shipping labels a person finalizes, each teammate's own sign-in via a native helper; caught 10 returned laptops still assigned | Swift · macOS app · Zendesk |
 | **Badge Console** | Badge photos → verified access-control records, with a dry run first and read-back verification; pairs a whole stack of badge photos at once | AI vision · Browser automation |
 | **Door & Access Console** | Interactive map of 137 access-control devices from the integrator's drawings, with field-walk checks, vendor service and cost tracking, and AI answers from its own records | Access control · AI vision |
 | **Team Ticket Board** | Shared live queue view with team claims, flags and notes, plus AI triage | Zendesk API · Claude |
